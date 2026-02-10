@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>@yield('title')</title>
+
+    <link rel="shortcut icon" type="image/x-icon" href="/asset/img/apple-touch-icon.png" />
+
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Nunito:300,300i,400,400i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet" />
+
+    <!-- Vendor CSS Files -->
+    <link href="{{ asset('asset/vendor/aos/aos.css') }}" rel="stylesheet" />
+    <link href="{{ asset('asset/vendor/bootstrap/css/bootstrap.min.css') }}" rel="stylesheet" />
+    <link href="{{ asset('asset/vendor/bootstrap-icons/bootstrap-icons.css') }}" rel="stylesheet" />
+    <link href="{{ asset('asset/vendor/glightbox/css/glightbox.min.css') }}" rel="stylesheet" />
+    <link href="{{ asset('asset/vendor/remixicon/remixicon.css') }}" rel="stylesheet" />
+    <link href="{{ asset('asset/vendor/swiper/swiper-bundle.min.css') }}" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" referrerpolicy="no-referrer" />
+
+    <!-- Template Main CSS File -->
+    <link href="{{ asset('asset/css/style.css') }}" rel="stylesheet" />
+
+    @stack('styles')
+</head>
+
+<body>
+    <header id="header">
+        <div class="tw-head">
+            <div class="container">
+                <nav class="navbar navbar-right">
+                    <a class="navbar-brand tw-nav-brand" href="index.html">
+                        <img src="{{ asset('asset/img/logosps.png') }}" width="50" height="50" alt="PT Semarang Pesona Semesta">
+                    </a>
+
+                    <nav id="navbar" class="navbar">
+                        <ul>
+                            <li><a class="nav-link scrollto" href="{{ route('beranda') }}">Beranda</a></li>
+                            <hr>
+                            <li><a class="nav-link scrollto" href="#about">Tentang Kami</a></li>
+                            <hr>
+                            <li><a class="nav-link scrollto" href="#services">Layanan Kami</a></li>
+                            <hr>
+                            <li><a class="nav-link scrollto" href="#armada">Armada</a></li>
+                            <hr>
+                            <li><a class="nav-link scrollto" href="#galeri">Galeri</a></li>
+                            <hr>
+                            <li><a class="nav-link scrollto" href="#team">Team</a></li>
+                            <hr>
+                            <li><a href="{{ route('show-blog') }}">Blog</a></li>
+                            <hr>
+                            <li><a class="nav-link scrollto" href="#contact">Kontak</a></li>
+                            <hr>
+                        </ul>
+                        <i class="bi bi-list mobile-nav-toggle"></i>
+                    </nav>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <div class="content">
+        @yield('content')
+    </div>
+
+    <footer id="footer" class="footer">
+        <div class="footer-newsletter">
+            <div class="container"></div>
+        </div>
+
+        <div class="container">
+            <div class="copyright">
+                &copy; Copyright <strong><span>SemarangPesonaSemesta</span></strong>. All Rights Reserved
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="back-to-top d-flex align-items-center justify-content-center">
+        <i class="bi bi-arrow-up-short"></i>
+    </a>
+
+    <!-- Vendor JS Files -->
+    <script src="{{ asset('asset/vendor/purecounter/purecounter_vanilla.js') }}"></script>
+    <script src="{{ asset('asset/vendor/aos/aos.js') }}"></script>
+
+    <!-- BOOTSTRAP BUNDLE (cukup 1) -->
+    <script src="{{ asset('asset/vendor/bootstrap/js/bootstrap.bundle.min.js') }}"></script>
+
+    <script src="{{ asset('asset/vendor/glightbox/js/glightbox.min.js') }}"></script>
+    <script src="{{ asset('asset/vendor/isotope-layout/isotope.pkgd.min.js') }}"></script>
+    <script src="{{ asset('asset/vendor/swiper/swiper-bundle.min.js') }}"></script>
+    <script src="{{ asset('asset/vendor/php-email-form/validate.js') }}"></script>
+
+    <!-- Template Main JS File -->
+    <script src="{{ asset('asset/js/main.js') }}"></script>
+
+    @stack('scripts')
+</body>
+</html>
